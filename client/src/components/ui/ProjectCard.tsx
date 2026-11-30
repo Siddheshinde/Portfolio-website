@@ -74,6 +74,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         )}
       </div>
 
+      {project.slug === "campusloop" && <Link to="/projects/campusloop"><img src="/campusloop/screen-9.webp" alt="CampusLoop dashboard" style={{width:"100%",height:180,objectFit:"cover",objectPosition:"top",borderRadius:8}} /></Link>}
       {/* Title */}
       <h3
         style={{

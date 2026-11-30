@@ -11,6 +11,7 @@ const fadeUp = {
 const stagger = { animate: { transition: { staggerChildren: 0.12 } } };
 
 const FEATURED_PROJECTS = [
+  {slug: "campusloop", title: "CampusLoop", tagline: "A connected campus placement experience — UX/UI case study, design system and final screens.", tech: ["Figma", "UX/UI", "Design Systems"], status: "completed" as const},
   {
     slug: 'nutrilens',
     title: 'NutriLens',

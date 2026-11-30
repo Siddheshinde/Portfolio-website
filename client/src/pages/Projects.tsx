@@ -7,6 +7,7 @@ import ErrorMessage from '@/components/ui/ErrorMessage';
 import type { Project } from '@/types';
 
 const STATIC_PROJECTS: Project[] = [
+ { _id: "campusloop", slug: "campusloop", title: "CampusLoop", tagline: "Campus placement experience — UX/UI case study, design system and final screens.", description: "Academic group design project", tech: ["Figma", "UX/UI", "Design Systems"], problem: "Fragmented placement journeys", solution: "Connected placement experience", architecture: "Student, alumni and administrator flows", features: [], challenges: [], learnings: [], status: "completed", order: 0, thumbnail: "/campusloop/screen-9.webp" },
     {
     _id: '4',
     slug: 'animated-icecream',
